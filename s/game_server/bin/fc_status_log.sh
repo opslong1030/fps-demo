@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 
 keep_connection="NO"
 

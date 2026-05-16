@@ -57,12 +57,12 @@
 	<!-- Log Server Configuration-->	
 	<bean id="faultTolerance" class="com.pde.log.client.faulttolerance.impl.FaultToleranceByLog" />
 	<bean id="xunleiLogClient" class="com.pde.log.client.LogClient" >
-			<constructor-arg index="0"  type="java.lang.String" value="10.10.12.14" />
+			<constructor-arg index="0"  type="java.lang.String" value="10.210.52.3" />
 			<constructor-arg index="1"  type="int" value="8085" />
 			<constructor-arg index="2"  type="com.pde.log.client.faulttolerance.FaultTolerance" ref="faultTolerance" />
 	</bean>
 	<bean id="logClient" class="com.pde.log.client.LogClient" >
-			<constructor-arg index="0"  type="java.lang.String" value="10.10.12.14" />
+			<constructor-arg index="0"  type="java.lang.String" value="10.210.52.3" />
 			<constructor-arg index="1"  type="int" value="8086" />
 			<constructor-arg index="2"  type="com.pde.log.client.faulttolerance.FaultTolerance" ref="faultTolerance" />
 	</bean>
@@ -76,12 +76,12 @@
 	<bean id="dataSource" class="org.apache.commons.dbcp.BasicDataSource" destroy-method="close">
 		<property name="driverClassName" value="com.mysql.jdbc.Driver" />
    	<!-- 	<property name="url" value="jdbc:mysql://121.14.82.47/bj?characterEncoding=utf8&amp;autoReconnect=true&amp;noAccessToProcedureBodies=true" /> -->
-   		<!--<property name="url" value="jdbc:mysql://10.10.12.15/bj?characterEncoding=utf8&amp;autoReconnect=true&amp;noAccessToProcedureBodies=true" /> 
+   		<!--<property name="url" value="jdbc:mysql://10.210.52.3/bj?characterEncoding=utf8&amp;autoReconnect=true&amp;noAccessToProcedureBodies=true" /> 
 		<property name="username" value="bj" />
 		<property name="password" value="123456" />--> 
-		<property name="url" value="jdbc:mysql://10.10.12.15/bj?characterEncoding=utf8&amp;autoReconnect=true&amp;noAccessToProcedureBodies=true" /> 
-		<property name="username" value="bj" />
-		<property name="password" value="123456" />   
+		<property name="url" value="jdbc:mysql://127.0.0.1/bj?characterEncoding=utf8&amp;autoReconnect=true&amp;noAccessToProcedureBodies=true" /> 
+		<property name="username" value="root" />
+		<property name="password" value="Wang5615." />   
 		<property name="initialSize" value="10" />  
 		<property name="maxActive" value="100" />
 		<property name="maxIdle" value="100" /> 		
@@ -107,12 +107,12 @@
     </bean>
 	 	
 	<bean id="nosql" class="com.pearl.o2o.nosql.impl.Redis" destroy-method="shutdown" init-method="init">
-		<!-- <property name="host" value="121.14.82.47"/> --><property name="host" value="10.10.12.15"/>
-		<property name="port" value="6380"/>
+		<!-- <property name="host" value="121.14.82.47"/> --><property name="host" value="127.0.0.1"/>
+		<property name="port" value="6379"/>
 	</bean>
 	<bean id="nosqlMeta" class="com.pearl.o2o.nosql.impl.Redis" destroy-method="shutdown" init-method="init">
-		<!-- <property name="host" value="121.14.82.47"/> --><property name="host" value="10.10.12.15"/>
-		<property name="port" value="6380"/>
+		<!-- <property name="host" value="121.14.82.47"/> --><property name="host" value="127.0.0.1"/>
+		<property name="port" value="6379"/>
 	</bean>
 	
 	<bean id="xunleiLogger" class="com.pde.log.client.InforLogger" >
