@@ -1,0 +1,12 @@
+Sat May 16 11:07:03 AM CST 2026 : restart ./apexserver --daemon --log 10.210.52.3:11111 --config ./apex.cfg --debug 10 --address=10.210.52.3:9003
+Sat May 16 11:07:03 AM CST 2026 : restart ./matchingserver --daemon --log 10.210.52.3:11111 --config ./match.cfg --debug 10 --proxy_listen 0.0.0.0:16000
+Sat May 16 11:07:03 AM CST 2026 : restart ./channelserver --daemon --log 10.210.52.3:11111 --config ./channel.cfg --debug 10 --server-id=1 --channel-id=1 --channel-addr=10.210.52.3:9011 --channel-domain-name=10.210.52.3 --proxy-addr=10.210.52.3:9001
+Sat May 16 11:07:03 AM CST 2026 : restart ./proxyserver --daemon --log 10.210.52.3:11111 --config ./proxy.cfg --debug 10 --client-listen=0.0.0.0:15000 --channel-listen=10.210.52.3:9001 --gm-listen=10.210.52.3:9002 --apex-server=10.210.52.3:9003 --match-server=0.0.0.0:16000 -i 10.210.52.3:8090
+Sat May 16 11:08:42 AM CST 2026 : restart ./matchingserver --daemon --log 10.210.52.3:11111 --config ./match.cfg --debug 10 --proxy_listen 0.0.0.0:16000
+Sat May 16 11:08:42 AM CST 2026 : restart ./apexserver --daemon --log 10.210.52.3:11111 --config ./apex.cfg --debug 10 --address=10.210.52.3:9003
+Sat May 16 11:08:42 AM CST 2026 : restart ./channelserver --daemon --log 10.210.52.3:11111 --config ./channel.cfg --debug 10 --server-id=1 --channel-id=1 --channel-addr=10.210.52.3:9011 --channel-domain-name=10.210.52.3 --proxy-addr=10.210.52.3:9001
+Sat May 16 11:08:42 AM CST 2026 : restart ./proxyserver --daemon --log 10.210.52.3:11111 --config ./proxy.cfg --debug 10 --client-listen=0.0.0.0:15000 --channel-listen=10.210.52.3:9001 --gm-listen=10.210.52.3:9002 --apex-server=10.210.52.3:9003 --match-server=0.0.0.0:16000 -i 10.210.52.3:8090
+Sat May 16 11:24:44 AM CST 2026 : restart ./channelserver --daemon --log 10.210.52.3:11111 --config ./channel.cfg --debug 10 --server-id=1 --channel-id=1 --channel-addr=10.210.52.3:9011 --channel-domain-name=10.210.52.3 --proxy-addr=10.210.52.3:9001
+Sat May 16 11:24:44 AM CST 2026 : restart ./apexserver --daemon --log 10.210.52.3:11111 --config ./apex.cfg --debug 10 --address=10.210.52.3:9003
+Sat May 16 11:24:44 AM CST 2026 : restart ./matchingserver --daemon --log 10.210.52.3:11111 --config ./match.cfg --debug 10 --proxy_listen 0.0.0.0:16000
+Sat May 16 11:24:44 AM CST 2026 : restart ./proxyserver --daemon --log 10.210.52.3:11111 --config ./proxy.cfg --debug 10 --client-listen=0.0.0.0:15000 --channel-listen=10.210.52.3:9001 --gm-listen=10.210.52.3:9002 --apex-server=10.210.52.3:9003 --match-server=0.0.0.0:16000 -i 10.210.52.3:8090
